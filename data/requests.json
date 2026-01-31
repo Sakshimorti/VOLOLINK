@@ -1,0 +1,27 @@
+{
+  "requests": [
+    {
+      "id": "R260131130835",
+      "organization": "Bharati Hospital",
+      "task_type": "medical assistance",
+      "required_skills": [
+        "patient care",
+        "first aid"
+      ],
+      "urgency": "high",
+      "location_km": 10,
+      "status": "active"
+    },
+    {
+      "id": "R260131132114",
+      "organization": "Animal Shelter",
+      "task_type": "logistics",
+      "required_skills": [
+        "logistics"
+      ],
+      "urgency": "high",
+      "location_km": 10,
+      "status": "active"
+    }
+  ]
+}

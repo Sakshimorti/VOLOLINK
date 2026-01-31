@@ -1,0 +1,56 @@
+{
+  "volunteers": [
+    {
+      "id": "V001",
+      "name": "Amit Sharma",
+      "skills": [
+        "first aid",
+        "patient care"
+      ],
+      "location_km": 3.2,
+      "availability": "today",
+      "past_tasks_completed": 0,
+      "average_rating": 4.9,
+      "reliability_score": 0.95,
+      "resume_path": "",
+      "history": []
+    },
+    {
+      "id": "V00ac9c5f",
+      "name": "soundarya",
+      "skills": [
+        "patient care",
+        "first aid"
+      ],
+      "location_km": 10.0,
+      "availability": "today",
+      "past_tasks_completed": 0,
+      "average_rating": 5.0,
+      "reliability_score": 1.0,
+      "resume_path": "",
+      "history": []
+    },
+    {
+      "id": "Ve54c4516",
+      "name": "Gayatri",
+      "skills": [
+        "logistics",
+        "psychological support"
+      ],
+      "location_km": 5.0,
+      "availability": "today",
+      "past_tasks_completed": 0,
+      "average_rating": 5.0,
+      "reliability_score": 1.0,
+      "resume_path": "",
+      "history": []
+    }
+  ],
+  "organizations": [
+    "City Health Center",
+    "Community Food Bank",
+    "Red Cross",
+    "Animal Shelter",
+    "Bharati Hospital"
+  ]
+}
